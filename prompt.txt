@@ -1,0 +1,1 @@
+garap make.fun secara otomatis supaya dia dapat USDC dari bounty — cek bounty yang lagi buka SETIAP 30 MENIT, bangun entrinya, dan laporkan setelah tiap submit (nama bounty, hadiah, deadline)
